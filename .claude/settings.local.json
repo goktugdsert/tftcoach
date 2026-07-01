@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(py -3 tests/test_auto_harvest.py)",
+      "Bash(py -3 -c ' *)"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+# Offline-only dependencies for the data pipeline / template harvesting.
+# NOT imported by the live app -- keeps the runtime lean and fast.
+#   pip install -r requirements-offline.txt
+easyocr>=1.7        # champion-name OCR for tools/auto_harvest.py (pulls torch)

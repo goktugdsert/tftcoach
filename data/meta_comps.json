@@ -1,0 +1,58 @@
+{
+  "set": "s17",
+  "patch": "16.13.1",
+  "generated": "SAMPLE - placeholder until Module 1 (merge_contract.py) writes the real file",
+  "schema_version": 1,
+  "comps": [
+    {
+      "id": "ap_sorcerers",
+      "name": "AP Sorcerers",
+      "tier": "S",
+      "win_rate": 0.63,
+      "archetype": "AP",
+      "carries": ["aurelionsol", "karma"],
+      "core": ["viktor", "aurora", "karma", "aurelionsol"],
+      "early": ["veigar", "twistedfate", "lissandra"]
+    },
+    {
+      "id": "ad_marksmen",
+      "name": "AD Marksmen",
+      "tier": "S",
+      "win_rate": 0.61,
+      "archetype": "AD",
+      "carries": ["xayah", "jhin"],
+      "core": ["corki", "missfortune", "xayah", "jhin"],
+      "early": ["caitlyn", "ezreal", "teemo"]
+    },
+    {
+      "id": "bruiser_fighters",
+      "name": "Bruiser Fighters",
+      "tier": "S",
+      "win_rate": 0.59,
+      "archetype": "AD",
+      "carries": ["masteryi", "graves"],
+      "core": ["jax", "gnar", "masteryi", "graves"],
+      "early": ["aatrox", "briar", "nasus"]
+    },
+    {
+      "id": "assassins",
+      "name": "Assassin Burst",
+      "tier": "S",
+      "win_rate": 0.58,
+      "archetype": "AD",
+      "carries": ["zed", "akali"],
+      "core": ["akali", "samira", "pyke", "zed"],
+      "early": ["talon", "pyke", "akali"]
+    },
+    {
+      "id": "ap_mages_tank",
+      "name": "AP Mage Frontline",
+      "tier": "A",
+      "win_rate": 0.55,
+      "archetype": "AP",
+      "carries": ["leblanc", "morgana"],
+      "core": ["mordekaiser", "diana", "leblanc", "morgana"],
+      "early": ["zoe", "gwen", "veigar"]
+    }
+  ]
+}

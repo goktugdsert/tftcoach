@@ -1,0 +1,6 @@
+# --- Cross-platform core (macOS + Windows). NO Overwolf, NO win-only libs. ---
+numpy>=1.24
+opencv-python>=4.8        # ORB/SIFT matching + image ops
+mss>=9.0                  # Fast cross-platform screen capture (Retina + DPI aware)
+requests>=2.31            # Module 1 (Riot API) only; harmless here
+PySide6>=6.5              # Module 4 overlay; not imported by the vision sensor

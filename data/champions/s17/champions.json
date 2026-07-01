@@ -1,0 +1,250 @@
+{
+  "aatrox": {
+    "cost": 1,
+    "display": "Aatrox"
+  },
+  "akali": {
+    "cost": 2,
+    "display": "Akali"
+  },
+  "aurelionsol": {
+    "cost": 4,
+    "display": "Aurelion Sol"
+  },
+  "aurora": {
+    "cost": 3,
+    "display": "Aurora"
+  },
+  "bard": {
+    "cost": 5,
+    "display": "Bard"
+  },
+  "belveth": {
+    "cost": 2,
+    "display": "Bel'Veth"
+  },
+  "blitzcrank": {
+    "cost": 5,
+    "display": "Blitzcrank"
+  },
+  "briar": {
+    "cost": 1,
+    "display": "Briar"
+  },
+  "caitlyn": {
+    "cost": 1,
+    "display": "Caitlyn"
+  },
+  "chogath": {
+    "cost": 1,
+    "display": "Cho'Gath"
+  },
+  "corki": {
+    "cost": 4,
+    "display": "Corki"
+  },
+  "diana": {
+    "cost": 3,
+    "display": "Diana"
+  },
+  "ezreal": {
+    "cost": 1,
+    "display": "Ezreal"
+  },
+  "fiora": {
+    "cost": 5,
+    "display": "Fiora"
+  },
+  "fizz": {
+    "cost": 3,
+    "display": "Fizz"
+  },
+  "galio": {
+    "cost": 4,
+    "display": "The Mighty Mech"
+  },
+  "gnar": {
+    "cost": 2,
+    "display": "Gnar"
+  },
+  "gragas": {
+    "cost": 2,
+    "display": "Gragas"
+  },
+  "graves": {
+    "cost": 5,
+    "display": "Graves"
+  },
+  "gwen": {
+    "cost": 2,
+    "display": "Gwen"
+  },
+  "illaoi": {
+    "cost": 3,
+    "display": "Illaoi"
+  },
+  "jax": {
+    "cost": 2,
+    "display": "Jax"
+  },
+  "jhin": {
+    "cost": 5,
+    "display": "Jhin"
+  },
+  "jinx": {
+    "cost": 2,
+    "display": "Jinx"
+  },
+  "kaisa": {
+    "cost": 3,
+    "display": "Kai'Sa"
+  },
+  "karma": {
+    "cost": 4,
+    "display": "Karma"
+  },
+  "kindred": {
+    "cost": 4,
+    "display": "Kindred"
+  },
+  "leblanc": {
+    "cost": 4,
+    "display": "LeBlanc"
+  },
+  "leona": {
+    "cost": 1,
+    "display": "Leona"
+  },
+  "lissandra": {
+    "cost": 1,
+    "display": "Lissandra"
+  },
+  "lulu": {
+    "cost": 3,
+    "display": "Lulu"
+  },
+  "maokai": {
+    "cost": 3,
+    "display": "Maokai"
+  },
+  "masteryi": {
+    "cost": 4,
+    "display": "Master Yi"
+  },
+  "milio": {
+    "cost": 2,
+    "display": "Milio"
+  },
+  "missfortune": {
+    "cost": 3,
+    "display": "Miss Fortune"
+  },
+  "mordekaiser": {
+    "cost": 2,
+    "display": "Mordekaiser"
+  },
+  "morgana": {
+    "cost": 4,
+    "display": "Morgana"
+  },
+  "nami": {
+    "cost": 4,
+    "display": "Nami"
+  },
+  "nasus": {
+    "cost": 1,
+    "display": "Nasus"
+  },
+  "nunu": {
+    "cost": 4,
+    "display": "Nunu & Willump"
+  },
+  "ornn": {
+    "cost": 3,
+    "display": "Ornn"
+  },
+  "pantheon": {
+    "cost": 2,
+    "display": "Pantheon"
+  },
+  "poppy": {
+    "cost": 1,
+    "display": "Poppy"
+  },
+  "pyke": {
+    "cost": 2,
+    "display": "Pyke"
+  },
+  "rammus": {
+    "cost": 4,
+    "display": "Rammus"
+  },
+  "reksai": {
+    "cost": 1,
+    "display": "Rek'Sai"
+  },
+  "rhaast": {
+    "cost": 3,
+    "display": "Rhaast"
+  },
+  "riven": {
+    "cost": 4,
+    "display": "Riven"
+  },
+  "samira": {
+    "cost": 3,
+    "display": "Samira"
+  },
+  "shen": {
+    "cost": 5,
+    "display": "Shen"
+  },
+  "sona": {
+    "cost": 5,
+    "display": "Sona"
+  },
+  "tahmkench": {
+    "cost": 4,
+    "display": "Tahm Kench"
+  },
+  "talon": {
+    "cost": 1,
+    "display": "Talon"
+  },
+  "teemo": {
+    "cost": 1,
+    "display": "Teemo"
+  },
+  "twistedfate": {
+    "cost": 1,
+    "display": "Twisted Fate"
+  },
+  "urgot": {
+    "cost": 3,
+    "display": "Urgot"
+  },
+  "veigar": {
+    "cost": 1,
+    "display": "Veigar"
+  },
+  "vex": {
+    "cost": 5,
+    "display": "Vex"
+  },
+  "viktor": {
+    "cost": 3,
+    "display": "Viktor"
+  },
+  "xayah": {
+    "cost": 4,
+    "display": "Xayah"
+  },
+  "zed": {
+    "cost": 5,
+    "display": "Zed"
+  },
+  "zoe": {
+    "cost": 2,
+    "display": "Zoe"
+  }
+}
